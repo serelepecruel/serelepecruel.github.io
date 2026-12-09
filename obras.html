@@ -9,7 +9,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="obras-page">
 <header class="bar">
   <a class="logo" href="index.html">Luis Napoli<span>.</span></a>
   <nav><a class="on" href="obras.html">Obras</a><a href="sobre.html">Sobre</a><a href="sobre.html#contato">Contato</a></nav>
@@ -21,6 +21,7 @@ const g = document.getElementById('grid');
 WORKS.forEach((w, k) => {
   const a = document.createElement('a');
   a.href = 'index.html#' + (k + 1);
+  a.className = 'c-' + w.cor;
   a.innerHTML = '<img loading="lazy" src="img/' + w.img + '-thumb.jpg" alt=""><p><em></em><span></span></p>';
   a.querySelector('img').alt = w.title;
   a.querySelector('em').textContent = w.title;
