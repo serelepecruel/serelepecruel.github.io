@@ -7,11 +7,11 @@
 <meta name="description" content="Luis Napoli, artista visual. Pintura a óleo sobre suportes encontrados. São Paulo.">
 <meta property="og:title" content="Luis Napoli">
 <meta property="og:description" content="Pintura a óleo sobre suportes encontrados. São Paulo.">
-<meta property="og:image" content="https://serelepecruel.github.io/img/santa-pandega.jpg">
+<meta property="og:image" content="https://serelepecruel.github.io/img/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body class="c-amarelo">
 <header class="bar">
@@ -26,7 +26,7 @@
   <div class="count"><b id="n">01</b> / <span id="total"></span></div>
 </main>
 
-<script src="works.js?v=3"></script>
+<script src="works.js?v=4"></script>
 <script>
 const stage = document.getElementById('stage');
 const slides = WORKS.map((w, k) => {
@@ -35,7 +35,7 @@ const slides = WORKS.map((w, k) => {
   const img = new Image();
   img.alt = w.title + (w.sub ? ', ' + w.info : '');
   img.decoding = 'async';
-  img.dataset.src = 'img/' + w.img + '.jpg';
+  img.dataset.src = 'img/' + w.img + '.webp';
   d.appendChild(img);
   stage.insertBefore(d, stage.firstChild);
   return d;
