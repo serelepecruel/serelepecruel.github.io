@@ -3,117 +3,64 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Luis Napoli · Artista visual</title>
-<meta name="description" content="Luis Napoli, artista visual em São Paulo. Pintura a óleo sobre suportes encontrados: granito, metal, tecido, madeira e argamassa.">
-<meta property="og:title" content="Luis Napoli · Artista visual">
+<title>Luis Napoli</title>
+<meta name="description" content="Luis Napoli, artista visual. Pintura a óleo sobre suportes encontrados. São Paulo.">
+<meta property="og:title" content="Luis Napoli">
 <meta property="og:description" content="Pintura a óleo sobre suportes encontrados. São Paulo.">
-<meta property="og:image" content="img/seu-cuca.jpg">
+<meta property="og:image" content="https://serelepecruel.github.io/img/santa-pandega.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header class="top">
-  <a class="name" href="#">Luis Napoli</a>
-  <nav>
-    <a href="#obras">Obras</a>
-    <a href="#pesquisa">Pesquisa</a>
-    <a href="#trajetoria">Trajetória</a>
-    <a href="#contato">Contato</a>
-  </nav>
+<header class="bar">
+  <a class="logo" href="index.html">Luis Napoli<span>.</span></a>
+  <nav><a href="obras.html">Obras</a><a href="sobre.html">Sobre</a><a href="sobre.html#contato">Contato</a></nav>
 </header>
 
-<section class="hero">
-  <h1>Luis Napoli</h1>
-  <p>Artista visual · São Paulo</p>
-  <p class="lead">Pintura a óleo sobre o que está ao alcance: saca de café, tampo de mesa de metal, granito, madeira, lona e tecido.</p>
-</section>
+<main class="stage" id="stage" aria-roledescription="carrossel" aria-label="Obras">
+  <button class="zone prev" id="prev" aria-label="Obra anterior"></button>
+  <button class="zone next" id="next" aria-label="Próxima obra"></button>
+  <div class="cap" aria-live="polite"><em id="t"></em><span id="i"></span></div>
+  <div class="count"><b id="n">01</b> / <span id="total"></span></div>
+</main>
 
-<section id="obras" class="works">
-  <figure class="work">
-    <img src="img/seu-cuca.jpg" alt="Seu Cuca, pintura a óleo sobre lona" loading="lazy">
-    <figcaption><em>Seu Cuca</em><span>2025 · Tinta óleo sobre lona · 122 × 69 cm</span></figcaption>
-  </figure>
-  <figure class="work">
-    <img src="img/santa-pandega.jpg" alt="Santa Pândega, pintura a óleo sobre tecido" loading="lazy">
-    <figcaption><em>Santa Pândega</em><span>2026 · Tinta a óleo sobre tecido · 95 × 100 cm</span></figcaption>
-  </figure>
-  <figure class="work pair">
-    <div class="pair-imgs">
-      <img src="img/seu-prego-frente.jpg" alt="Seu Prego, vista frontal" loading="lazy">
-      <img src="img/seu-prego-lateral.jpg" alt="Seu Prego, vista lateral" loading="lazy">
-    </div>
-    <figcaption><em>Seu Prego</em><span>2026 · Tinta a óleo sobre madeira · 56 × 40 × 12 cm · frente e lateral</span></figcaption>
-  </figure>
-  <figure class="work">
-    <img src="img/dime-porque-estoy-triste.jpg" alt="Dime porque estoy triste, pintura a óleo sobre madeira" loading="lazy">
-    <figcaption><em>Dime porque estoy triste</em><span>2023 · Tinta óleo sobre madeira · 54 × 38 cm</span></figcaption>
-  </figure>
-  <figure class="work">
-    <img src="img/boa-noite-tristeza.jpg" alt="Boa noite tristeza, pintura a óleo sobre tampo de mesa de metal" loading="lazy">
-    <figcaption><em>Boa noite tristeza</em><span>2023 · Tinta óleo sobre tampo de mesa de metal · 60 × 60 cm</span></figcaption>
-  </figure>
-  <figure class="work">
-    <img src="img/ali-pio.jpg" alt="Alí/pio, díptico a óleo sobre eucatex" loading="lazy">
-    <figcaption><em>Alí/pio (díptico)</em><span>2024 · Tinta óleo sobre eucatex · 91 × 36 cm (cada parte)</span></figcaption>
-  </figure>
-  <figure class="work">
-    <img src="img/o-imperfeito.jpg" alt="O imperfeito, argamassa com pigmento e óleo sobre madeira" loading="lazy">
-    <figcaption><em>O imperfeito</em><span>2023 · Argamassa com pigmento e tinta óleo sobre madeira · 36 × 30 cm</span></figcaption>
-  </figure>
-  <figure class="work pair">
-    <div class="pair-imgs">
-      <img src="img/nomade-frente.jpg" alt="Nômade, frente" loading="lazy">
-      <img src="img/nomade-verso.jpg" alt="Nômade, verso com texto sobre metal" loading="lazy">
-    </div>
-    <figcaption><em>Nômade</em><span>2021 · Tinta óleo sobre metal · 70 × 40 cm · frente e verso</span></figcaption>
-  </figure>
-</section>
-
-<section id="pesquisa" class="text">
-  <h2>Pesquisa</h2>
-  <p>Minha pesquisa parte da ideia de "fugazi", gíria usada para descrever algo falso, inautêntico ou de má qualidade, para pensar a pintura como espaço de delírio romântico: um universo de possibilidades que funciona como alternativa para lidar com o mundo efetivo.</p>
-  <p>O ponto de partida são os lugares por onde passei, os seres que vi e as lembranças que permanecem. Busco uma figuração em que o essencial não é a representação do objeto, mas o signo e os valores psicológicos atribuídos às imagens: figuras populares, ícones de fé, personagens entre o santo e o assombro.</p>
-  <p>Pinto a óleo sobre suportes encontrados no cotidiano e incorporo argamassa e pigmento à superfície, criando camadas espessas, quase escultóricas. O suporte não é neutro: carrega o uso, o desgaste e a memória do lugar de onde veio, e passa a fazer parte da imagem.</p>
-</section>
-
-<section id="trajetoria" class="text cv">
-  <h2>Trajetória</h2>
-  <p>Natural de Castro (PR), vive e trabalha em São Paulo. Bacharel em Artes Plásticas pela Escola Guignard, Universidade do Estado de Minas Gerais (UEMG), 2016 a 2019.</p>
-
-  <h3>Exposições coletivas</h3>
-  <ul>
-    <li><span>2025</span> Auê na Parede, Paço das Artes</li>
-    <li><span>2024</span> Crisálida, Ocupação Artemísia</li>
-  </ul>
-
-  <h3>Salões</h3>
-  <ul>
-    <li><span>2023</span> 19º Salão Ubatuba de Artes Visuais</li>
-    <li><span>2023</span> Salão de Artes Visuais de Vinhedo</li>
-    <li><span>2023</span> Salão de Arte Contemporânea de Formosa</li>
-  </ul>
-
-  <h3>Bolsas e formação complementar</h3>
-  <ul>
-    <li><span>2024</span> Temas de Arte Contemporânea, com Tiago Mesquita (bolsista)</li>
-    <li><span>2023</span> Clínica Geral, Ateliê 397 (bolsista)</li>
-    <li><span>2017</span> Iniciação científica FAPEMIG (bolsista)</li>
-  </ul>
-
-  <h3>Gestão e curadoria</h3>
-  <p>Desde 2025, trabalha na Casa Yara DW, espaço independente de arte em São Paulo, com curadoria, montagem, gestão, vendas e comunicação. Exposições: Se Fosse um Verde Vivo, Indiscretos, Reimpressões (Renata Pelegrini), Fissura, Amigo do Sol, Amante da Lua (Thiago Neves) e Rotas, na SP-Arte.</p>
-</section>
-
-<footer id="contato" class="contact">
-  <h2>Contato</h2>
-  <p><a href="https://www.instagram.com/napoli_lu/" target="_blank" rel="noopener">Instagram @napoli_lu</a></p>
-  <p><a href="https://linktr.ee/napoli_lu" target="_blank" rel="noopener">E-mail, WhatsApp e portfólio em PDF</a></p>
-  <p><a href="https://www.linkedin.com/in/luis-napoli-913a83428/" target="_blank" rel="noopener">LinkedIn</a></p>
-  <p class="small">© Luis Napoli. Todas as imagens pertencem ao artista.</p>
-</footer>
-
+<script src="works.js"></script>
+<script>
+const stage = document.getElementById('stage');
+const slides = WORKS.map((w, k) => {
+  const d = document.createElement('div');
+  d.className = 'slide';
+  const img = new Image();
+  img.alt = w.title + (w.sub ? ', ' + w.info : '');
+  img.decoding = 'async';
+  img.dataset.src = 'img/' + w.img + '.jpg';
+  d.appendChild(img);
+  stage.insertBefore(d, stage.firstChild);
+  return d;
+});
+const pad = x => String(x).padStart(2, '0');
+document.getElementById('total').textContent = pad(WORKS.length);
+let cur = 0;
+function load(k) { const im = slides[k].querySelector('img'); if (!im.src) im.src = im.dataset.src; }
+function show(k) {
+  cur = (k + WORKS.length) % WORKS.length;
+  slides.forEach((s, j) => s.classList.toggle('on', j === cur));
+  load(cur); load((cur + 1) % WORKS.length); load((cur - 1 + WORKS.length) % WORKS.length);
+  const w = WORKS[cur];
+  document.getElementById('t').textContent = w.title;
+  document.getElementById('i').textContent = w.info;
+  document.getElementById('n').textContent = pad(cur + 1);
+  history.replaceState(null, '', '#' + (cur + 1));
+}
+document.getElementById('prev').onclick = () => show(cur - 1);
+document.getElementById('next').onclick = () => show(cur + 1);
+addEventListener('keydown', e => { if (e.key === 'ArrowRight') show(cur + 1); if (e.key === 'ArrowLeft') show(cur - 1); });
+let x0 = null;
+stage.addEventListener('touchstart', e => x0 = e.touches[0].clientX, { passive: true });
+stage.addEventListener('touchend', e => { if (x0 === null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 40) show(cur + (dx < 0 ? 1 : -1)); x0 = null; });
+show((parseInt(location.hash.slice(1)) || 1) - 1);
+</script>
 </body>
 </html>
