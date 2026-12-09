@@ -64,6 +64,7 @@ a { color: inherit; text-decoration: none; }
 /* página de obras: fundo claro, cada obra no bloco da sua cor */
 .obras-page { background: #fff; --accent: var(--vermelho); }
 .obras-page .bar { background: #fff; }
+.bar.solid { background: var(--bg); align-items: center; padding-top: 18px; padding-bottom: 18px; }
 .page { padding: 120px clamp(18px, 3vw, 40px) 80px; }
 .grid { columns: 3 280px; column-gap: clamp(14px, 2vw, 24px); }
 .grid a { display: block; break-inside: avoid; margin-bottom: clamp(14px, 2vw, 24px); background: var(--bg); color: var(--fg); padding: clamp(18px, 2.4vw, 34px); }
